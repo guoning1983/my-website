@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      SEO / 社交标签：取值源自 src/site.config.ts 的人设信息（name / role / tagline）。
+      静态直出（不依赖 JS），保证不执行脚本的爬虫可读；修改人设信息时请同步更新此处。
+    -->
+    <title>郭宁 · 前端开发工程师｜个人品牌站</title>
+    <meta
+      name="description"
+      content="郭宁的个人品牌站，前端开发工程师。用简洁的代码，构建有温度的数字体验——React / TypeScript 技术栈、项目展示与技术实践。"
+    />
+    <link rel="canonical" href="https://guoning.github.io/my-website/" />
+    <!-- Open Graph 社交标签：og:image 为占位 SVG，替换 PNG 时仅需改扩展名 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="郭宁 · 前端开发工程师｜个人品牌站" />
+    <meta
+      property="og:description"
+      content="郭宁的个人品牌站，前端开发工程师。用简洁的代码，构建有温度的数字体验——React / TypeScript 技术栈、项目展示与技术实践。"
+    />
+    <meta property="og:url" content="https://guoning.github.io/my-website/" />
+    <meta
+      property="og:image"
+      content="https://guoning.github.io/my-website/social-preview.svg"
+    />
+    <meta property="og:site_name" content="郭宁的个人品牌站" />
+    <meta property="og:locale" content="zh_CN" />
+    <script>
+      // 防闪烁：在任何可见内容渲染前确定主题
+      // 优先读取用户手动选择；存储不可用或无记录时回退系统偏好
+      var stored = null
+      try {
+        stored = localStorage.getItem('theme')
+      } catch (e) {}
+      var dark = stored
+        ? stored === 'dark'
+        : window.matchMedia('(prefers-color-scheme: dark)').matches
+      document.documentElement.classList.toggle('dark', dark)
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

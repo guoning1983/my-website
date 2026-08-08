@@ -1,0 +1,3 @@
+# 全站通用允许策略：自然覆盖 Googlebot 及其他爬虫
+User-agent: *
+Allow: /
